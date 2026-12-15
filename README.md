@@ -72,4 +72,8 @@ node tests/e2e.js             # la app entera en un navegador con pantalla de ce
 
 ## Licencia
 
-[MIT](LICENSE). Usala, copiala y adaptala para tu emprendimiento.
+© 2026 Maximiliano Roca. [MIT](LICENSE): usala, copiala y adaptala para tu emprendimiento.
+
+---
+
+Más proyectos en [github.com/roca-byte](https://github.com/roca-byte)
